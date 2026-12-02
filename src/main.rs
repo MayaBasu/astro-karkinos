@@ -10,9 +10,7 @@ use crate::geometry::Grid1DUnits::{angstroms, nm, um};
 use crate::gridded_data::{DATA1D, DATA2D};
 use crate::gridded_data::DetectorUnits::{AverageElectrons, Electrons};
 use crate::uvex::config::Config;
-use crate::uvex::config::Toggle::{off, on};
-use crate::uvex::oversample::run_oversample_demo;
-use crate::uvex::psf_bin_test;
+
 use crate::uvex::uvex::{Channel, UVEX};
 use crate::uvex::uvex::Channel::NUV;
 
@@ -21,10 +19,19 @@ pub mod uvex;
 pub mod telescope;
 pub mod gridded_data;
 
+pub mod RustSim;
 
-
+use std::convert::TryInto;
+use std::time;
+use crate::RustSim::effects::speedtest_effects;
 
 pub fn main() {
+    
+    speedtest_effects();
+
+
+
+    panic!();
     let background_grid = GRID2D::new(
         [2,2],
         [4.,4.],
@@ -34,8 +41,8 @@ pub fn main() {
 
 
 
-    run_oversample_demo();
-    panic!();
+
+
     
     
     

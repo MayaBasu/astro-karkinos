@@ -25,3 +25,4 @@ convolutions-rs = "0.3.4"
 clap = { version = "4.0.0-rc.1" , features = ["derive"] }
 clap_derive = { version = "4.0.0-rc.1" }
 markdown2pdf = "1.6.0"
+fastrand = "2.4.1"

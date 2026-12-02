@@ -349,6 +349,7 @@ dependencies = [
  "eframe",
  "egui",
  "egui_plot",
+ "fastrand",
  "markdown2pdf",
  "ndarray 0.17.2",
  "ndarray-conv",
